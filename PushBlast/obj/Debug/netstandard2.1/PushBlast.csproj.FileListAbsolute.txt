@@ -1,0 +1,16 @@
+C:\Users\makar\Downloads\PushBlast_fixed\PushBlast\PushBlast\bin\Debug\netstandard2.1\PushBlast.deps.json
+C:\Users\makar\Downloads\PushBlast_fixed\PushBlast\PushBlast\bin\Debug\netstandard2.1\PushBlast.dll
+C:\Users\makar\Downloads\PushBlast_fixed\PushBlast\PushBlast\bin\Debug\netstandard2.1\PushBlast.pdb
+C:\Users\makar\Downloads\PushBlast_fixed\PushBlast\PushBlast\obj\Debug\netstandard2.1\PushBlast.csproj.AssemblyReference.cache
+C:\Users\makar\Downloads\PushBlast_fixed\PushBlast\PushBlast\obj\Debug\netstandard2.1\PushBlast.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\makar\Downloads\PushBlast_fixed\PushBlast\PushBlast\obj\Debug\netstandard2.1\PushBlast.csproj.CoreCompileInputs.cache
+C:\Users\makar\Downloads\PushBlast_fixed\PushBlast\PushBlast\obj\Debug\netstandard2.1\PushBlast.dll
+C:\Users\makar\Downloads\PushBlast_fixed\PushBlast\PushBlast\obj\Debug\netstandard2.1\PushBlast.pdb
+D:\JBProjects\RIDER\PushBlast\PushBlast\bin\Debug\netstandard2.1\PushBlast.deps.json
+D:\JBProjects\RIDER\PushBlast\PushBlast\bin\Debug\netstandard2.1\PushBlast.dll
+D:\JBProjects\RIDER\PushBlast\PushBlast\bin\Debug\netstandard2.1\PushBlast.pdb
+D:\JBProjects\RIDER\PushBlast\PushBlast\obj\Debug\netstandard2.1\PushBlast.csproj.AssemblyReference.cache
+D:\JBProjects\RIDER\PushBlast\PushBlast\obj\Debug\netstandard2.1\PushBlast.GeneratedMSBuildEditorConfig.editorconfig
+D:\JBProjects\RIDER\PushBlast\PushBlast\obj\Debug\netstandard2.1\PushBlast.csproj.CoreCompileInputs.cache
+D:\JBProjects\RIDER\PushBlast\PushBlast\obj\Debug\netstandard2.1\PushBlast.dll
+D:\JBProjects\RIDER\PushBlast\PushBlast\obj\Debug\netstandard2.1\PushBlast.pdb
